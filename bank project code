@@ -1,0 +1,71 @@
+//The prototype of the program I developed to deposit money to the bank
+
+#include <iostream>
+
+using namespace std;
+
+int main () {
+    int cevap , miktar ;
+    
+    cout <<"Bankaya para yatırmak istermisiniz : ";
+    cout <<"1.Evet" << endl;
+    cout <<"2.Hayir" << endl;
+    cout <<"Lütfen Cevabınızı Seçiniz: ";
+    cin >> cevap;
+    
+    switch (cevap) {
+        case 1 :
+          cout <<"Kaç para yatırmak istersiniz:  ";
+          
+          cout <<"1. 15.000 Tl ";
+          cout <<"2. 30.000 Tl ";
+          cout <<"3. 45.000 Tl ";
+          cout <<"4. 100.000 Tl ";
+          
+          cout <<" Lütfen yatırmak istediğiniz para miktarını belirtiniz: ";
+          cin >> miktar;
+          
+          switch (miktar) {
+              case 1 :
+                cout <<"15.000 Tl başarıyla hesaba yatırılmıştır." << endl;
+              
+                break ;
+                
+              case 2 :
+                cout <<"30.000 Tl başarıyla hesaba yatırılmıştır." << endl;
+                
+                break;
+                
+              case 3 :
+                cout <<"45.000 Tl başarıyla hesaba yatırılmıştır." << endl;
+                
+                break ;
+              case 4 :
+                cout <<"100.000 Tl başarıyla hesaba yatırılmıştır." << endl;
+                
+                break ;
+                
+              default :
+                cout <<"İşlem gerçekleştirilemiyor." << endl;
+              
+              
+          }
+          
+          
+          
+          break ;
+          
+        case 2 :
+          cout <<"Görüşmek üzere" << endl;
+          
+          break;
+          
+        default :
+          cout <<"İşlem gerçekleştirilemiyor" << endl;
+          
+    return 0;
+        
+    }
+    
+    
+}
